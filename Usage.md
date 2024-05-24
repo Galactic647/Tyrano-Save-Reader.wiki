@@ -69,7 +69,7 @@ additional options:
 
 If you are playing a game and you want to change some values in the save, then you can use this monitor function to do a real time parsing of the save file into a json file. You can have an application like `notepad++` or `sublime text` to open the json file and start changing values. Once you've saved the changes from the json file, it will by synced into the save file automatically. You can then reload your game from the save and the value will be changed.
 
-#### Note: It's recommended to turn off auto save and only do saves manually in the text editor.
+**Note: It's recommended to turn off auto save and only do saves manually in the text editor.**
 
 ### Example usage
 
